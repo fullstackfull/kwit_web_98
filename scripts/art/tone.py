@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy
 from PIL import Image
 
-TONES = {'sage': [(0, '#7ca588'), (.3, '#a2c2a6'), (.62, '#c7dac2'), (.86, '#ecebd3'), (1, '#fbf0d9')]}
+TONES = {'sage': [(0, '#b08dd5'), (.3, '#c7b0e9'), (.62, '#d9cff7'), (.86, '#e6e2fc'), (1, '#e4effd')]}
 SMOOTH = 5
 
 tone, *pictures, target = sys.argv[1:]

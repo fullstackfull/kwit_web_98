@@ -11,30 +11,30 @@
   --bs-tertiary-bg: var(--p-surface-2);
   --bs-tertiary-color: var(--p-muted);
   --bs-dark: var(--p-text);
-  --bs-dark-rgb: 6, 41, 27;
+  --bs-dark-rgb: 16, 32, 79;
   --bs-light: var(--p-surface-2);
-  --bs-light-rgb: 241, 246, 238;
+  --bs-light-rgb: 245, 248, 255;
   --bs-link-color: var(--p-link);
-  --bs-link-color-rgb: 11, 99, 72;
+  --bs-link-color-rgb: 122, 39, 193;
   --bs-link-hover-color: var(--p-primary);
   --bs-heading-color: var(--p-text);
   --bs-body-color: var(--p-text-2);
   --bs-body-bg: var(--p-surface);
-  --bs-body-bg-rgb: 251, 253, 249;
+  --bs-body-bg-rgb: 243, 249, 253;
   --bs-emphasis-color: var(--p-text);
   --bs-border-color: var(--p-line);
   --bs-border-color-translucent: var(--p-line);
   --bs-border-radius: var(--p-r-sm);
   --bs-border-radius-sm: var(--p-r-xs);
   --bs-border-radius-lg: var(--p-r);
-  --bs-success: #1e5b4c;
-  --bs-success-rgb: 30, 91, 76;
+  --bs-success: #235a4d;
+  --bs-success-rgb: 105, 55, 160;
   --success-dark: var(--p-ok);
-  --bs-warning: #b87510;
-  --bs-warning-rgb: 184, 117, 16;
+  --bs-warning: #b5791f;
+  --bs-warning-rgb: 204, 59, 251;
   --warning-dark: var(--p-warn);
-  --bs-danger: #b13244;
-  --bs-danger-rgb: 177, 50, 68;
+  --bs-danger: #bc1c4a;
+  --bs-danger-rgb: 188, 28, 74;
   --danger-dark: var(--p-bad);
   --bs-info: #2a6f8a;
   --bs-info-rgb: 42, 111, 138;
@@ -47,7 +47,7 @@
   --bg-shade: var(--p-surface);
   --title-color: var(--p-text);
   --title-clr: var(--p-text);
-  --shadow-color-rgb: 11, 46, 34;
+  --shadow-color-rgb: 17, 38, 95;
   --bs-box-shadow-sm: var(--p-lift);
   --bs-box-shadow: var(--p-lift);
   --bs-box-shadow-lg: var(--p-float);
@@ -90,10 +90,10 @@
 }
 
 :root[data-k-theme="dark"] {
-  --bs-body-bg-rgb: 11, 39, 28;
-  --bs-dark-rgb: 247, 244, 234;
-  --bs-light-rgb: 16, 49, 36;
-  --bs-link-color-rgb: 236, 208, 166;
+  --bs-body-bg-rgb: 19, 32, 70;
+  --bs-dark-rgb: 232, 241, 250;
+  --bs-light-rgb: 17, 37, 95;
+  --bs-link-color-rgb: 235, 200, 250;
 }
 
 .k-console { --k-control-height: var(--p-touch); --k-card-radius: var(--p-r); --k-table-head-bg: var(--p-surface-2); }
