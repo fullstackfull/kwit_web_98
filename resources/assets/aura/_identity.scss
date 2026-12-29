@@ -3,5 +3,7 @@ $arabic: "Rubik"; $arabic-file: "rubik"; $arabic-stand-in: 104%;
 $latin: "Figtree"; $latin-file: "figtree"; $latin-stand-in: 98%;
 // What sets the Arabic letters to the measure the look was drawn in; null says nothing.
 $arabic-size: 98%; $arabic-ascent: 71.8%; $arabic-descent: 30.2%; $arabic-gap: 20.4%;
-// How wide the whole logo and the small sign are to their height; how wide the whole logo stands at least; how tall it, or the sign, stands at the head of the site.
-$logo-shape: 1.643; $sign-shape: 1.455; $logo-at-least: 0px; $head-height: 72px;
+// How wide the whole logo and the small sign are to their height; how wide each of them stands at least; how tall the one at the head of the site stands.
+$logo-shape: 1.643; $sign-shape: 1.455; $logo-at-least: 0px; $sign-at-least: 0px; $head-height: 72px;
+// How tall they have to be to stand that wide.
+$logo-least-height: ceil($logo-at-least / $logo-shape); $sign-least-height: ceil($sign-at-least / $sign-shape);

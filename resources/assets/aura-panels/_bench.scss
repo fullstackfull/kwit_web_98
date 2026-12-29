@@ -35,6 +35,7 @@
 .k-window { overflow: hidden; border-radius: 16px; background: #f3f9fd; color: #10204f; box-shadow: 0 0 0 1px rgb(232 241 250 / .16), 0 30px 54px -30px rgb(0 0 0 / .75); }
 .k-window__bar { display: flex; align-items: center; gap: 10px; height: 34px; padding-inline: 12px; background: #e8e3f9; }
 .k-window__bar svg { flex: none; width: 24px; height: 12px; color: #977fac; }
+.k-window__bar > img { flex: none; width: 18px; height: 18px; border-radius: 4px; object-fit: contain; }
 .k-window__address { flex: 1; overflow: hidden; height: 20px; padding-inline: 10px; border-radius: 10px; background: #f3f9fd; color: #644b84; font: 500 11px/20px var(--p-font); direction: ltr; text-align: left; text-overflow: ellipsis; white-space: nowrap; }
 
 // ---- which markets it is for, touched one by one: data-k-markets around a list of several answers
