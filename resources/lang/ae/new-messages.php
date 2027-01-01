@@ -30680,7 +30680,7 @@ return [
 	'member_removed' => 'أُزيل العضو',
 	'price_removed' => 'أُزيل السعر',
 	'sign_in_for_staff_is_coming_soon' => 'تسجيل دخول الطاقم قريبًا',
-	'شهادة_TLS_—_لا_يجري_قياسه' => 'شهادة TLS — لا يجري قياسه',
+	'شهادة_TLS_—_لا_يجري_قياسه' => 'شهادة TLS، لا يجري قياسه',
 	'Vendor_details' => 'Vendor details',
 	'The_code_has_already_been_taken.' => 'The code has already been taken.',
 	'The_barcode_has_already_been_taken.' => 'The barcode has already been taken.',
